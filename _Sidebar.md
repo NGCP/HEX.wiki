@@ -1,2 +1,2 @@
 ### Contributing
-* [Setting Up Your Dev Environment] (www.google.com)
+* [Setting Up Your Dev Environment] (https://www.google.com)
