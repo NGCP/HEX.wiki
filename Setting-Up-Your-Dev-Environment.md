@@ -24,3 +24,9 @@ Otherwise, you can skip this section and go straight to **Cloning to Your Local 
 5. Navigate to a directory that you would like to contain your local copy
 6. Run the following command: `git clone repo-reference`, where `repo-reference` is what you copied in Step 3 on GitHub. This will create a new folder in your current directory and fill it with everything from the GitHub repo, as well as a hidden `.git` folder that enables Git to track your repo locally
 
+You now should have a working copy of the NGCP HEX repo on your local machine. There are only a couple things you still need to do before you can start contributing.
+
+#### Installing Python
+Similar to Git, first run `python3 --version` in a command-line. If you don't get an error, proceed to the next section. \
+Otherwise, 
+
