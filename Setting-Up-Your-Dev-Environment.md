@@ -1,6 +1,6 @@
 Unlike some software teams, we do not want you to clone this repo directly to your local machine to work on it. Instead, we would like you to fork this repo to your own private GitHub account, and then clone your forked repo onto your local machine, after which you can make edits to your local copy.
 
-If you run into problems at any point during this setup process, you can message our team lead, Matthew Lewis, on Slack for help.
+If you run into problems at any point during this setup process, you can message our team lead, Matthew Lewis, on Slack for help. (If you are not already on the NGCP slack, see [Getting Connected](
 
 # Instructions
 
