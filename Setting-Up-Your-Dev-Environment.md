@@ -26,6 +26,7 @@ Pip is a package management system that will install and manage Python packages 
 1. Check if Pip is already installed: run `pip3 --version` on your command-line
 2. If you get an error, follow these steps to download and install Pip:
 
+
 #### QGroundControl
 QGroundControl is a drone simulator application we will be using to test our code.
 1. Check if QGroundControl is already installed: Go to your computer's Applications folder and search for QGroundControl
