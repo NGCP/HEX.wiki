@@ -10,7 +10,7 @@ You will need to install certain pieces of software onto your computer. This sec
 #### Git
 Git (different from GitHub) is a version-control software that GitHub is built around.
 1. Check if Git is already installed: run `git --version` on your command-line
-2. If you get an error, follow the steps for your OS to install Git on your computer here: <a href="https://www.atlassian.com/git/tutorials/install-git" target="_blank">https://www.atlassian.com/git/tutorials/install-git</a>
+2. If you get an error, follow the steps for your OS to install Git on your computer here: <a href="https://www.atlassian.com/git/tutorials/install-git" target="_blank">test</a>
 
 #### Python
 Python is the primary language our code will be written in, so you will need to install the Python interpreter.
