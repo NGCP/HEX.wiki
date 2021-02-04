@@ -16,9 +16,9 @@ Git (different from GitHub) is a version-control software that GitHub is built a
 Python is the primary language our code will be written in, so you will need to install the Python interpreter.
 1. Check if Python is already installed: run `python3 --version` on your command-line
 2. If you get an error, follow these steps to download and install Python:
-   1. Navigate to the Python website: https://www.python.org
-   2. Click on the blue "Downloads" tab, which will give you a dropdown menu, and select the option for your OS
-   3. Click on the link that says "Latest Python 3 Release - Python 3.X.X". It should be at the top of the webpage
+   1. Navigate to this Python webpage: https://www.python.org/downloads/mac-osx/
+   2. Click on the link that says "Latest Python 3 Release - Python 3.X.X", where "3.X.X is the latest version, like 3.9.1 for example. It should be at the top of the webpage
+   3. Scroll down to the bottom of the webpage, where it says "Files"
 3. poop
 
 #### Pip
