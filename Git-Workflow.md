@@ -17,3 +17,4 @@ If you have written some code that fixes an issue, or just have general changes 
 10. Add Matthew as a reviewer by going to the "Reviewers" tab of the pull request on the upper right and searching for his name
 
 ### Working With Branches
+Most small changes should be done on the main branch of your local repo, and then pushed to the main branch of the NGCP repo. If you are working on a larger component, feel free to create your own branch to work on.
