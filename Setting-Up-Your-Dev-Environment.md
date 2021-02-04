@@ -19,7 +19,6 @@ Python is the primary language our code will be written in, so you will need to 
    1. Navigate to this Python webpage: https://www.python.org/downloads/mac-osx/
    2. Click on the link that says "Latest Python 3 Release - Python 3.X.X", where "3.X.X is the latest version, like 3.9.1 for example. It should be at the top of the webpage
    3. Scroll down to the bottom of the webpage, where it says "Files"
-3. poop
 
 #### Pip
 Pip is a package management system that will install and manage Python packages for you.
