@@ -24,8 +24,10 @@ Python is the primary language our code will be written in, so you will need to 
 #### Pip
 Pip is a package management system that will install and manage Python packages for you.
 1. Check if Pip is already installed: run `pip3 --version` on your command-line
-2. If you get an error, follow these steps to download and install Pip:
-
+2. If you get an error, run these commands on your command-line to download and install Pip:
+   1. `curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py`
+   2. `python3 get-pip.py`
+   3. `rm get-pip.py` (Mac/Linux) or `del get-pip.py` (Windows)
 
 #### QGroundControl
 QGroundControl is a drone simulator application we will be using to test our code.
