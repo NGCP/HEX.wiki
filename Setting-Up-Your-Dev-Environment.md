@@ -53,4 +53,8 @@ You should now be viewing your own copy of this repo, saved to your own account.
 You now should have a working copy of the NGCP HEX repo on your local machine. The only things left to do is get your development environment configured properly, which the next section will cover.
 
 ### Configuring Your Dev Environment
-To be edited once we have things to configure.
+In order to be able to pull down changes that others have made from the NGCP GitHub repo to your local copy, you will need to add that repo as a remote (a Git term that means a remote, or separate, repository that you would like to interact with).
+
+To do this, navigate into the directory containing your local repo, and run these commands:
+1. `git remote add ngcp https://github.com/NGCP/HEX`
+2. `git remote set-url --push ngcp no-pushing`
