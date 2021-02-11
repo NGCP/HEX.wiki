@@ -60,7 +60,7 @@ You should now be viewing your own copy of this repo, saved to your own account.
 #### Setting Up Push Access to Your Forked Repo
 In order to be able to push changes that you make from your local copy to the fork you made, you will need to add that repo as a remote (a Git term that means a remote, or separate, repository that you would like to interact with).
 
-First, go to the homepage of your forked repo, and follow Steps 2-4 of [Cloning to Your Local Machine](https://github.com/NGCP/HEX/wiki/Setting-Up-Your-Dev-Environment/_edit#cloning-to-your-local-machine).
+First, go to the homepage of your forked repo, and follow Steps 2-4 of [Cloning to Your Local Machine](https://github.com/NGCP/HEX/wiki/Setting-Up-Your-Dev-Environment#cloning-to-your-local-machine).
 
 Now, on a command line, navigate into the directory containing your local repo, and run these commands:
 1. `git remote add myfork repo-reference`, where `repo-reference` is what you copied on GitHub
