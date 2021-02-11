@@ -5,7 +5,7 @@ Whenever you are working on the project and want to see if anyone else has added
 
 ### Integrating Your Work
 If you have written some code that fixes an issue, or just have general changes you would like to be accessible to others, then follow this process:
-1. Run `git push origin master`. This will send your commits up to the forked GitHub repository you have in your GitHub account
+1. Run `git push origin branchname`, where branchname is the branch with changes you would like to send. This will send your commits up to the forked GitHub repository you have in your GitHub account
 2. Navigate to the pull requests page for the NGCP/HEX repo: https://github.com/NGCP/HEX/pulls
 3. Click on the green button labeled "New pull request" on the right side of the screen
 4. Click on the small blue link labeled "compare across forks" that is embedded in some text near the top of the screen
