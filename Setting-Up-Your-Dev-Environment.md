@@ -56,11 +56,15 @@ You now should have a working copy of the NGCP HEX repo on your local machine. T
 ### Configuring Your Dev Environment
 
 #### Setting Up Pull Access to NGCP repo
-In order to be able to pull down changes that others have made from the NGCP GitHub repo to your local copy, you will need to add that repo as a remote (a Git term that means a remote, or separate, repository that you would like to interact with).
+In order to be able to pull down changes that others have made from the NGCP GitHub repo to your local copy, you will need to add that repo as a remote (a Git term that means a remote, or separate, repository that you would like to interact with). You will also need to set your main branch to track the NGCP main branch.
 
 To do this, navigate into the directory containing your local repo, and run these commands:
 1. `git remote add ngcp https://github.com/NGCP/HEX`
 2. `git remote set-url --push ngcp no-pushing`
+3. `git fetch ngcp`
+4. `git branch -u ngcp/main`
+
+Finally, run a `git pull` to make sure everything works and is up to date.
 
 #### Creating a Python Virtual Environment
 It is highly recommended to use a virtual environment for running Python. To create the virtual environment, run `python3 -m venv venv` in your repo directory. This will create a folder in that directory called `venv` that contains all of the files needed to run the virtual environment.
