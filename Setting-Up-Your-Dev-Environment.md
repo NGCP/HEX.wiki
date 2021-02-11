@@ -63,9 +63,8 @@ In order to be able to push changes that you make from your local copy to the fo
 
 First, go to the homepage of your forked repo, and follow Steps 2-4 of [Cloning to Your Local Machine](https://github.com/NGCP/HEX/wiki/Setting-Up-Your-Dev-Environment#cloning-to-your-local-machine).
 
-Now, on a command line, navigate into the directory containing your local repo, and run these commands:
-1. `git remote add myfork repo-reference`, where `repo-reference` is what you copied on GitHub
-2. `git remote set-url --pull myfork no-pulling`
+Now, on a command line, navigate into the directory containing your local repo, and run this command:  
+`git remote add myfork repo-reference`, where `repo-reference` is what you copied on GitHub
 
 Finally, run a `git pull` to make sure everything works and is up to date.
 
