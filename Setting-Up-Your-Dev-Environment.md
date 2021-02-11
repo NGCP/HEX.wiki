@@ -44,7 +44,8 @@ Now that you have all the software you need, you can move on to the next section
 5. Open the command-line interface for your OS (e.g. Terminal for MacOS, Command Prompt for Windows)
 6. Navigate to a directory that you would like to contain your local copy
 7. Run the following command: `git clone repo-reference`, where `repo-reference` is what you copied on GitHub in Step 3. This will create a new folder in your current directory and fill it with everything from the GitHub repo as well as a hidden `.git` folder that enables Git to track your repo locally
-8. Run the following command: `git remote set-url --push origin no-pushing`. This will make it so you don't accidentally push your work straight to the NGCP repo
+8. Navigate into the newly created `HEX` directory
+9. Run the following command: `git remote set-url --push origin no-pushing`. This will make it so you don't accidentally push your work straight to the NGCP repo
 
 You now should have a working copy of the NGCP HEX repo on your local machine. Next you will need to create a fork of the GitHub repo that you will push your work to.
 
