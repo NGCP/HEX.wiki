@@ -14,7 +14,7 @@ If you have written some code that fixes an issue, or just have general changes 
 7. Click on the green button labeled "Create pull request" on the right side of the screen
 8. Fill out the pull request by giving it a short descriptive title and describing what you've changed, any testing you did, and any issues the pull request will fix
 9. Click on the green button labeled "Create pull request". This will officially submit the pull request to the NGCP/HEX repo for others to view
-10. Add Matthew as a reviewer by going to the "Reviewers" tab of the pull request on the upper right and searching for his name
+10. Add Matthew as a reviewer by going to the "Reviewers" tab of the pull request on the upper right and searching for his name (GitHub username "matthewlewis112")
 
 ### Working With Branches
 Most small changes should be done on the main branch of your local repo, and then pushed to the main branch of the NGCP repo. If you are working on a larger component, feel free to create your own branch to work on.
