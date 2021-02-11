@@ -66,7 +66,7 @@ First, go to the homepage of your forked repo, and follow Steps 2-4 of [Cloning 
 Now, on a command line, navigate into the directory containing your local repo, and run this command:  
 `git remote add myfork repo-reference`, where `repo-reference` is what you copied on GitHub
 
-Finally, run a `git pull` to make sure everything works and is up to date.
+Finally, run a `git pull` followed by a `git push myfork main` to make sure everything works and is up to date.
 
 #### Creating a Python Virtual Environment
 It is highly recommended to use a virtual environment for running Python. To create the virtual environment, run `python3 -m venv venv` in your repo directory. This will create a folder in that directory called `venv` that contains all of the files needed to run the virtual environment.
