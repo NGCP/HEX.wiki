@@ -1,11 +1,11 @@
 This page will describe how to use Git to effectively contribute to this project. It will consist of fetching others' changes, pushing your own changes, and working with branches.
 
 ### Fetching External Changes
-Whenever you are working on the project and want to see if anyone else has added something, just run `git pull ngcp`. This will automatically fetch and merge in changes from the NGCP/HEX repo, keeping your local copy up-to-date. If you run into any merge conflicts as a result of this command, navigate to this [guide](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging), scroll down to the section titled "Basic Merge Conflicts", and follow the instructions there.
+Whenever you are working on the project and want to see if anyone else has added something, just run `git pull`. This will automatically fetch and merge in changes from the NGCP/HEX repo, keeping your local copy up-to-date. If you run into any merge conflicts as a result of this command, navigate to this [guide](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging), scroll down to the section titled "Basic Merge Conflicts", and follow the instructions there.
 
 ### Integrating Your Work
 If you have written some code that fixes an issue, or just have general changes you would like to be accessible to others, then follow this process:
-1. Run `git push origin branchname`, where branchname is the branch with changes you would like to send. This will send your commits up to the forked GitHub repository you have in your GitHub account
+1. Run `git push myfork branchname`, where branchname is the branch with changes you would like to send. This will send your commits up to the forked GitHub repository you have in your GitHub account
 2. Navigate to the pull requests page for the NGCP/HEX repo: https://github.com/NGCP/HEX/pulls
 3. Click on the green button labeled "New pull request" on the right side of the screen
 4. Click on the small blue link labeled "compare across forks" that is embedded in some text near the top of the screen
