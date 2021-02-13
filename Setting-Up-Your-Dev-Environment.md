@@ -71,6 +71,6 @@ Finally, run a `git pull` followed by a `git push myfork main` to make sure ever
 #### Creating a Python Virtual Environment
 It is highly recommended to use a virtual environment for running Python. To create the virtual environment, run `python3 -m venv venv` in your repo directory. This will create a folder in that directory called `venv` that contains all of the files needed to run the virtual environment.
 
-To activate the environment, run `. venv/bin/activate`. If this is successful you should now see `(venv)` as a prefix to your shell prompt.
+To activate the environment, run `. venv/bin/activate`. If this is successful you should now see `(venv)` as a prefix to your shell prompt. You only need to be in the virtual environment if you are installing Python packages or running Python code.
 
 When you are done working, run `deactivate` to deactivate the environment.
