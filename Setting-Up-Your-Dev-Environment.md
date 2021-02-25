@@ -78,9 +78,9 @@ To activate the environment, run `. venv/bin/activate`. If this is successful yo
 When you are done working, run `deactivate` to deactivate the environment.
 
 **_Windows:_**
-To activate the environment, run `venv/Scripts/activate.bat`. If this is successful you should now see `(venv)` as a prefix to your shell prompt. You only need to be in the virtual environment if you are installing Python packages (like with Pip, for example) or running Python code.
+To activate the environment, run `. venv/Scripts/activate`. If this is successful you should now see `(venv)` as a prefix to your shell prompt. You only need to be in the virtual environment if you are installing Python packages (like with Pip, for example) or running Python code.
 
-When you are done working, run `venv/Scripts/deactivate.bat` to deactivate the environment.
+When you are done working, run `. venv/Scripts/deactivate` to deactivate the environment.
 
 #### Installing Dependencies
 There are a number of Python packages that you will need to be able to run the source code.
