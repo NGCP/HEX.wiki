@@ -85,6 +85,6 @@ When you are done working, run `. venv/Scripts/deactivate` to deactivate the env
 #### Installing Dependencies
 There are a number of Python packages that you will need to be able to run the source code.
 
-To install them, navigate into the project directory, and activate your virtual environment (`. venv/bin/activate`). Next, run `pip3 install -r requirements.txt`.
+To install them, navigate into the project directory, and activate your virtual environment. Next, run `pip3 install -r requirements.txt`.
 
 You only need to do this once, not every time you use your virtual environment.
