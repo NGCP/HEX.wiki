@@ -74,3 +74,10 @@ It is highly recommended to use a virtual environment for running Python. To cre
 To activate the environment, run `. venv/bin/activate`. If this is successful you should now see `(venv)` as a prefix to your shell prompt. You only need to be in the virtual environment if you are installing Python packages (like with Pip, for example) or running Python code.
 
 When you are done working, run `deactivate` to deactivate the environment.
+
+#### Installing Dependencies
+There are a number of Python packages that you will need to be able to run the source code.
+
+To install them, navigate into the project directory, and activate your virtual environment (`. venv/bin/activate`). Next, run `pip3 install -r requirements.txt`.
+
+You only need to do this once, not every time you use your virtual environment.
