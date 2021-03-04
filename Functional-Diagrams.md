@@ -2,4 +2,4 @@
 <Insert Here>
 
 # Coms
-![](https://drive.google.com/file/d/1UP8xAHU4FwN7l35rUXGizUCwaWJUCSqO/view?usp=sharing)
+https://user-images.githubusercontent.com/71291167/110016848-5f637380-7cda-11eb-8cbe-85cd1d9b717c.png
